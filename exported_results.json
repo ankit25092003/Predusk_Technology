@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "filename": "sample_invoice.txt",
+    "title": "Extracted Title for sample_invoice.txt",
+    "category": "Invoice",
+    "summary": "This is an auto-generated summary from the asynchronous worker.",
+    "keywords": [
+      "finance",
+      "report",
+      "text/plain"
+    ]
+  }
+]

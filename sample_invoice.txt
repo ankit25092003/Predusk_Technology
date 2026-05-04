@@ -1,0 +1,7 @@
+Invoice Number: INV-2024-001
+Date: 2024-05-01
+Customer: Tech Corp
+Total Amount: $5,000.00
+Items:
+- Consulting Services
+- Software Licenses

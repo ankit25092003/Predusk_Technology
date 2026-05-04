@@ -1,0 +1,2 @@
+ID,Filename,Title,Category,Summary,Keywords
+1,sample_invoice.txt,Extracted Title for sample_invoice.txt,Invoice,This is an auto-generated summary from the asynchronous worker.,"finance,report,text/plain"
